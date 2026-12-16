@@ -70,86 +70,46 @@ Values are type placeholders from the API's published schema, not real data.
 ```json
 {
   "developer_ecosystem": {
-    "repository_name": "string",
-    "owner": "string",
-    "repository_url": "https://example.com/...",
-    "owner_avatar_url": "https://example.com/...",
-    "description": "string",
-    "website": "string",
+    "repository_name": "transformers",
+    "owner": "huggingface",
+    "repository_url": "https://github.com/huggingface/transformers",
+    "owner_avatar_url": "https://avatars.githubusercontent.com/u/25720743?v=4",
+    "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+    "website": "https://huggingface.co/transformers",
     "topics": [
-      "string"
+      "audio",
+      "deep-learning",
+      "deepseek",
+      "gemma",
+      "glm"
     ],
-    "primary_programming_language": "string",
-    "language_composition_percentages": {},
-    "star_count": 0,
-    "fork_count": 0,
-    "watcher_count": 0,
-    "open_issue_count": 0,
-    "open_pull_requests_count": 0,
-    "commit_history_summary": "string",
-    "default_branch": "string",
-    "created_date": "2026-01-01T12:00:00Z",
-    "releases": [
-      "string"
-    ],
-    "license_type": "string",
+    "star_count": 169853,
+    "fork_count": 35505,
+    "watcher_count": 1263,
+    "open_issue_count": 353,
+    "open_pull_requests_count": 873,
+    "default_branch": "main",
+    "created_date": "2018-10-29T13:56:00.000Z",
+    "license_type": "Apache-2.0",
     "is_fork": false,
     "is_archived": false,
-    "stack_overflow": {
-      "question_id": "1234567890",
-      "question_url": "https://example.com/...",
-      "question_title": "string",
-      "question_tags": [
-        "string"
-      ],
-      "question_score": 0,
-      "view_count": "string",
-      "asked_by": {
-        "name": "string",
-        "profile_url": "https://example.com/...",
-        "reputation": "string"
-      },
-      "asked_date": "2026-01-01T12:00:00Z",
-      "last_activity_date": "2026-01-01T12:00:00Z",
-      "question_body": "string",
-      "accepted_answer": false,
-      "code_blocks": [
-        "string"
-      ],
-      "date": "2026-01-01T12:00:00Z",
-      "answers_count": 0,
-      "answers": [
-        {
-          "answer_id": "1234567890",
-          "score": 0,
-          "is_accepted": false,
-          "author": {},
-          "date": "2026-01-01T12:00:00Z",
-          "body": "string",
-          "code_blocks": [
-            "string"
-          ]
-        }
-      ],
-      "related_questions": [
-        {
-          "title": "string",
-          "url": "https://example.com/...",
-          "votes": 0
-        }
-      ]
+    "primary_programming_language": "Python",
+    "language_composition_percentages": {
+      "Python": 99.9,
+      "Dockerfile": 0.1,
+      "Makefile": 0.0,
+      "Shell": 0.0,
+      "HCL": 0.0
     },
-    "community_discussions": [
-      {
-        "title": "string",
-        "url": "https://example.com/...",
-        "votes": 0,
-        "answers_count": 0,
-        "tags": [
-          "string"
-        ]
-      }
-    ]
+    "releases": [
+      "v5.27.1",
+      "v5.27.0",
+      "v5.26.0",
+      "v5.25.1",
+      "v5.25.0"
+    ],
+    "stack_overflow": null,
+    "community_discussions": []
   },
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
