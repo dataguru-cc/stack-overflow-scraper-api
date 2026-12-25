@@ -2,13 +2,13 @@
 
 Scrape Stack Overflow with a JSON API. This repo has working Python examples for DataGuru's Stack Overflow scraper API: Stack Overflow & GitHub Developer Ecosystem.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0055 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0047 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Stack Overflow APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Stack Overflow & GitHub Developer Ecosystem](#stack-overflow-github-developer-ecosystem) | Scrape developer ecosystem data combining GitHub repository metrics and Stack Overflow technical Q&A with accepted answers and code blocks. | $0.0055 | [https://dataguru.cc/apis/stackoverflow-developer-ecosystem/](https://dataguru.cc/apis/stackoverflow-developer-ecosystem/) |
+| [Stack Overflow & GitHub Developer Ecosystem](#stack-overflow-github-developer-ecosystem) | Scrape developer ecosystem data combining GitHub repository metrics and Stack Overflow technical Q&A with accepted answers and code blocks. | $0.0047 | [https://dataguru.cc/apis/stackoverflow-developer-ecosystem/](https://dataguru.cc/apis/stackoverflow-developer-ecosystem/) |
 
 ## Quick start
 
@@ -43,7 +43,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Scrape developer ecosystem data combining GitHub repository metrics and Stack Overflow technical Q&A with accepted answers and code blocks.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/stackoverflow/developer-ecosystem`
-- Price: $0.0055 per successful request ($5.50 per 1,000)
+- Price: $0.0047 per successful request ($4.70 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/stackoverflow-developer-ecosystem/
 - Documentation: https://dataguru.cc/documentation/stackoverflow-developer-ecosystem/

@@ -1,7 +1,7 @@
 """Stack Overflow scraper API: requests example.
 
 Runs DataGuru's Stack Overflow APIs and prints the JSON they return:
-  - Stack Overflow & GitHub Developer Ecosystem: $0.0055 per successful request ($5.50 per 1,000)
+  - Stack Overflow & GitHub Developer Ecosystem: $0.0047 per successful request ($4.70 per 1,000)
 
 Setup:
     pip install -r requirements.txt
