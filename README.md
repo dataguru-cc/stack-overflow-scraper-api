@@ -44,7 +44,7 @@ Scrape developer ecosystem data combining GitHub repository metrics and Stack Ov
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/stackoverflow/developer-ecosystem`
 - Price: $0.0047 per successful request ($4.70 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/stackoverflow-developer-ecosystem/
 - Documentation: https://dataguru.cc/documentation/stackoverflow-developer-ecosystem/
 
